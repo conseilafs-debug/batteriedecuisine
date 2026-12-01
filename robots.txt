@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /recherche/
+Disallow: /tools/
+
+Sitemap: https://DOMAINE-A-DEFINIR/sitemap.xml
