@@ -219,6 +219,8 @@ def page(path, title, desc, body, active=None, crumbs=None, ld=None, noindex=Fal
     if canon:
         head.append('<link rel="canonical" href="%s">' % esc(canon))
         head.append('<meta property="og:url" content="%s">' % esc(canon))
+    if path == "":
+        head.append('<meta name="google-site-verification" content="8Eum5sM8CKG_pU2vkQdgZWC1FIMhZrVIEEI3VE8otf8" />')
     head += [
         '<meta property="og:type" content="%s">' % ("article" if ld and any(x.get("@type") == "Article" for x in ld) else "website"),
         '<meta property="og:title" content="%s">' % esc(title),
