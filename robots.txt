@@ -3,4 +3,4 @@ Allow: /
 Disallow: /recherche/
 Disallow: /tools/
 
-Sitemap: https://DOMAINE-A-DEFINIR/sitemap.xml
+Sitemap: https://batteriedecuisine.pages.dev/sitemap.xml
